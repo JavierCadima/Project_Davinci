@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="480" viewBox="0 0 800 480">
+<rect width="800" height="480" fill="#ffffff"/>
+<rect x="72.00" y="38.40" width="672.00" height="398.40" fill="#ffffff" stroke="#333333" stroke-width="1.2"/>
+<line x1="102.55" y1="38.40" x2="102.55" y2="436.80" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="102.55" y1="436.80" x2="102.55" y2="441.80" stroke="#333333" stroke-width="1"/>
+<text x="102.55" y="454.80" font-family="sans-serif" font-size="11.0" text-anchor="middle" fill="#333333">0</text>
+<line x1="199.77" y1="38.40" x2="199.77" y2="436.80" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="199.77" y1="436.80" x2="199.77" y2="441.80" stroke="#333333" stroke-width="1"/>
+<text x="199.77" y="454.80" font-family="sans-serif" font-size="11.0" text-anchor="middle" fill="#333333">2</text>
+<line x1="297.00" y1="38.40" x2="297.00" y2="436.80" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="297.00" y1="436.80" x2="297.00" y2="441.80" stroke="#333333" stroke-width="1"/>
+<text x="297.00" y="454.80" font-family="sans-serif" font-size="11.0" text-anchor="middle" fill="#333333">4</text>
+<line x1="394.23" y1="38.40" x2="394.23" y2="436.80" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="394.23" y1="436.80" x2="394.23" y2="441.80" stroke="#333333" stroke-width="1"/>
+<text x="394.23" y="454.80" font-family="sans-serif" font-size="11.0" text-anchor="middle" fill="#333333">6</text>
+<line x1="491.46" y1="38.40" x2="491.46" y2="436.80" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="491.46" y1="436.80" x2="491.46" y2="441.80" stroke="#333333" stroke-width="1"/>
+<text x="491.46" y="454.80" font-family="sans-serif" font-size="11.0" text-anchor="middle" fill="#333333">8</text>
+<line x1="588.69" y1="38.40" x2="588.69" y2="436.80" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="588.69" y1="436.80" x2="588.69" y2="441.80" stroke="#333333" stroke-width="1"/>
+<text x="588.69" y="454.80" font-family="sans-serif" font-size="11.0" text-anchor="middle" fill="#333333">10</text>
+<line x1="685.92" y1="38.40" x2="685.92" y2="436.80" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="685.92" y1="436.80" x2="685.92" y2="441.80" stroke="#333333" stroke-width="1"/>
+<text x="685.92" y="454.80" font-family="sans-serif" font-size="11.0" text-anchor="middle" fill="#333333">12</text>
+<line x1="72.00" y1="418.69" x2="744.00" y2="418.69" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="67.00" y1="418.69" x2="72.00" y2="418.69" stroke="#333333" stroke-width="1"/>
+<text x="63.00" y="422.69" font-family="sans-serif" font-size="11.0" text-anchor="end" fill="#333333">-1</text>
+<line x1="72.00" y1="328.15" x2="744.00" y2="328.15" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="67.00" y1="328.15" x2="72.00" y2="328.15" stroke="#333333" stroke-width="1"/>
+<text x="63.00" y="332.15" font-family="sans-serif" font-size="11.0" text-anchor="end" fill="#333333">-0.5</text>
+<line x1="72.00" y1="237.60" x2="744.00" y2="237.60" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="67.00" y1="237.60" x2="72.00" y2="237.60" stroke="#333333" stroke-width="1"/>
+<text x="63.00" y="241.60" font-family="sans-serif" font-size="11.0" text-anchor="end" fill="#333333">0</text>
+<line x1="72.00" y1="147.05" x2="744.00" y2="147.05" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="67.00" y1="147.05" x2="72.00" y2="147.05" stroke="#333333" stroke-width="1"/>
+<text x="63.00" y="151.05" font-family="sans-serif" font-size="11.0" text-anchor="end" fill="#333333">0.5</text>
+<line x1="72.00" y1="56.51" x2="744.00" y2="56.51" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="67.00" y1="56.51" x2="72.00" y2="56.51" stroke="#333333" stroke-width="1"/>
+<text x="63.00" y="60.51" font-family="sans-serif" font-size="11.0" text-anchor="end" fill="#333333">1</text>
+<defs><clipPath id="clip_1"><rect x="72.00" y="38.40" width="672.00" height="398.40"/></clipPath></defs>
+<g clip-path="url(#clip_1)">
+<polyline fill="none" stroke="#e11d48" stroke-width="2.50" stroke-opacity="1.00" points="102.55,288.20 108.72,265.50 114.89,242.80 121.06,220.48 127.23,198.88 133.40,178.34 139.57,159.16 145.74,141.62 151.91,125.98 158.08,112.43 164.25,101.17 170.42,92.32 176.60,85.98 182.77,82.19 188.94,80.97 195.11,82.29 201.28,86.07 207.45,92.20 213.62,100.54 219.79,110.91 225.96,123.11 232.13,136.89 238.30,152.01 244.47,168.20 250.64,185.17 256.82,202.64 262.99,220.33 269.16,237.93 275.33,255.18 281.50,271.79 287.67,287.53 293.84,302.15 300.01,315.44 306.18,327.21 312.35,337.31 318.52,345.61 324.69,352.01 330.87,356.45 337.04,358.90 343.21,359.35 349.38,357.84 355.55,354.43 361.72,349.22 367.89,342.32 374.06,333.89 380.23,324.08 386.40,313.08 392.57,301.09 398.74,288.33 404.91,275.01 411.09,261.36 417.26,247.60 423.43,233.95 429.60,220.64 435.77,207.87 441.94,195.84 448.11,184.71 454.28,174.66 460.45,165.81 466.62,158.30 472.79,152.21 478.96,147.61 485.13,144.54 491.31,143.03 497.48,143.06 503.65,144.61 509.82,147.62 515.99,152.01 522.16,157.68 528.33,164.52 534.50,172.40 540.67,181.16 546.84,190.65 553.01,200.70 559.18,211.14 565.36,221.80 571.53,232.49 577.70,243.05 583.87,253.32 590.04,263.12 596.21,272.32 602.38,280.77 608.55,288.37 614.72,294.99 620.89,300.57 627.06,305.02 633.23,308.30 639.40,310.39 645.58,311.26 651.75,310.94 657.92,309.44 664.09,306.83 670.26,303.16 676.43,298.51 682.60,292.98 688.77,286.67 694.94,279.70 701.11,272.20 707.28,264.29 713.45,256.12"/>
+</g>
+<text x="408.00" y="26.40" font-family="sans-serif" font-size="15.0" text-anchor="middle" fill="#111111">Gráfico em Tempo Real (Frame 30)</text>
+<text x="408.00" y="474.80" font-family="sans-serif" font-size="13.0" text-anchor="middle" fill="#222222">Tempo t (s)</text>
+<text x="28.00" y="237.60" font-family="sans-serif" font-size="13.0" text-anchor="middle" fill="#222222" transform="rotate(-90 28 237.6)">Sinal A<tspan dy="3.25" font-size="9.4">0</tspan><tspan dy="-3.25" font-size="13.0"></tspan></text>
+<rect x="594.00" y="48.40" width="140.00" height="32.00" rx="4" fill="#ffffff" fill-opacity="0.88" stroke="#cbd5e1" stroke-width="1"/>
+<line x1="604.00" y1="60.40" x2="624.00" y2="60.40" stroke="#e11d48" stroke-width="2.5"/>
+<text x="632.00" y="64.40" font-family="sans-serif" font-size="11.0" text-anchor="start" fill="#111111">y(t) = e<tspan dy="-3.85" font-size="7.9">-0.08x</tspan><tspan dy="3.85" font-size="11.0"></tspan> sin(x + φ)</text>
+</svg>
