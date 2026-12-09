@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Project Davinci banner" width="100%">
+  <img src="Banner.png" alt="Project Davinci banner" width="100%">
 </p>
 
 <p align="center">
@@ -35,7 +35,7 @@ O **Project Davinci** permite criar e exportar gráficos usando Lua, sem precisa
 - Modo em tempo real com `plt.ion()`, `plt.pause()` e `plt.ioff()`.
 - Texto com subscritos, sobrescritos e símbolos gregos/matemáticos.
 - Exportação para SVG, PDF, PNG e PPM em Lua; JPEG depende de Pillow ou ImageMagick.
-- Usa o [Astros](./deps/Project-Astros/README.md) incluído em `deps/Project-Astros` para `linspace`. O caminho da dependência é configurado pela biblioteca.
+- Usa o [Astros](https://github.com/JavierCadima/Project-Astros) incluído em `deps/Project-Astros` para `linspace`. O caminho da dependência é configurado pela biblioteca.
 
 ### Requisitos
 
